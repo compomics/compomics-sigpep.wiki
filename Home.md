@@ -1,4 +1,4 @@
-# peptide signature transition set calculation (1) #
+# Peptide signature transition set calculation (1) #
 The image below shows shows how sigpep calculates target peptides and background peptides. 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_a.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
@@ -7,7 +7,7 @@ The image below shows shows how sigpep calculates target peptides and background
 
 ----
 
-# peptide signature transition set calculation (2) #
+# Peptide signature transition set calculation (2) #
 Once the background and target calculations are established, it is straightforward to define unique peptide signature transition sets.
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/ms_fig1_b.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/vspace.png)
@@ -59,7 +59,7 @@ All graphs are generated on-the-fly using the R package for statistical computin
 
 ----
 
-# form options #
+# Form options #
   * species
 	* homo
 	* mouse
