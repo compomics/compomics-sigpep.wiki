@@ -50,7 +50,7 @@ All graphs are generated on-the-fly using the R package for statistical computin
 This plot shows a frequency plot of the theoretical overlap for each fragment ion. In this case for instance, there were about 400 isobaric peptides in ensembl-human that generated a fragmention of 1225.7Da.
 All graphs are generated on-the-fly using the R package for statistical computing.
 All graphs are generated on-the-fly using the R package for statistical computing
-[source](https://github.com/compomics/compomics-sigpep/blob/master/sigpep-webapp-vaadin/src/main/resources/r/barplot.r)).
+([source](https://github.com/compomics/compomics-sigpep/blob/master/sigpep-webapp-vaadin/src/main/resources/r/barplot.r)).
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig3_b.png)
 
