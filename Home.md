@@ -15,7 +15,7 @@ The image below shows shows how sigpep calculates target peptides and background
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_a.png)
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
 
 ----
 
@@ -24,7 +24,7 @@ Once the background and target calculations are established, it is straightforwa
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_b.png)
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
 
 ----
 
@@ -34,7 +34,7 @@ Next, the corresponding form must be completed by providing the information requ
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig2.png)
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
 
 ----
 
@@ -42,7 +42,7 @@ Next, the corresponding form must be completed by providing the information requ
   * SigPep calculates the peptide background on-the-fly per user request. As this is highly demanding to our servers, *a maximum of three user request are performed simultaneously*. New requests will be queued, and will be executed after other request were completed. Your request status will be displayed the notification bar in the top of the screen.
   * Calculation of a unique peptide set for a single proteins takes *60 seconds* in average.
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
 
 ----
 
@@ -54,7 +54,7 @@ All graphs are generated on-the-fly using the R package for statistical computin
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig3_a.png)
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
 
 ----
 
@@ -67,7 +67,7 @@ All graphs are generated on-the-fly using the R package for statistical computin
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig3_b.png)
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
 
 ----
 
@@ -79,4 +79,4 @@ All graphs are generated on-the-fly using the R package for statistical computin
 	* da
 	* ppm
 
-[Go to top of page](#usage)
+[Go to top of page](#overview)
