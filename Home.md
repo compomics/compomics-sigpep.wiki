@@ -3,7 +3,7 @@ The image below shows shows how sigpep calculates target peptides and background
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_a.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
 
-[Go to top of page](#peptide-signature-transition-set-calculation-(1))
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
 
 ----
 
@@ -12,18 +12,27 @@ Once the background and target calculations are established, it is straightforwa
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/ms_fig1_b.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/vspace.png)
 
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
+
+----
 # SigPep web application interface #
 Via the tabs in the top-left side, the user can choose which *peptide* or *protein* needs to be targeted.
 Next, the corresponding form must be completed by providing the information required to simulate the isobaric peptide background.(See [#form_options form options] for details on the form.) Once the form is filled out, a new Sigpep task can be started. When the task completes, a new results table appears at the bottom of the screen, providing download links to retrieve all associated transitions, a graphical display of the targeted peptide and the isobaric peptide background, or an MS/MS ranked ion intensity prediction using PepNovo. Finally, the preferred transitions can be added to an export set that can be downloaded in the standard TraML file format, or directly converted into vendor specific input files via the TraML Converter.
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/ms_fig2.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/vspace.png)
 
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
 
+----
 
 # SigPep web application performance #
   * SigPep calculates the peptide background on-the-fly per user request. As this is highly demanding to our servers, *a maximum of three user request are performed simultaneously*. New requests will be queued, and will be executed after other request were completed. Your request status will be displayed the notification bar in the top of the screen.
   * Calculation of a unique peptide set for a single proteins takes *60 seconds* in average.
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/vspace.png)
+
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
+
+----
 
 # SigPep web graph reports (1) #
 [http://compomics-sigpep.googlecode.com/svn/wiki/images/graph_sig_bg.png]
@@ -33,6 +42,10 @@ All graphs are generated on-the-fly using the R package for statistical computin
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/ms_fig3_a.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/vspace.png)
 
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
+
+----
+
 # SigPep web graph reports (2) #
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/graph_sig_tg.png)
 This plot shows a frequency plot of the theoretical overlap for each fragment ion. In this case for instance, there were about 400 isobaric peptides in ensembl-human that generated a fragmention of 1225.7Da.
@@ -41,6 +54,10 @@ All graphs are generated on-the-fly using the R package for statistical computin
 [http://code.google.com/p/compomics-sigpep/source/browse/trunk/sigpep-webapp-vaadin/src/main/resources/r/barplot.r source]
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/ms_fig3_b.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/images/vspace.png)
+
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
+
+----
 
 # form options #
 	* species
@@ -56,3 +73,5 @@ All graphs are generated on-the-fly using the R package for statistical computin
   * tolerance
     * da
     * ppm
+
+[Go to top of page](#peptide-signature-transition-set-calculation-1)
