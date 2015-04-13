@@ -60,18 +60,11 @@ All graphs are generated on-the-fly using the R package for statistical computin
 ----
 
 # form options #
-	* species
-		* homo
-		* mouse
-	* tolerance
-		* da
-		* ppm
- 
   * species
-    * homo
-    * mouse
+	* homo
+	* mouse
   * tolerance
-    * da
-    * ppm
+	* da
+	* ppm
 
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
