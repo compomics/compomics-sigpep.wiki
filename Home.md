@@ -6,7 +6,7 @@
  * [SigPep web application performance](#sigpep-web-application-performance)
  * [SigPep web graph reports (1)](#sigpep-web-graph-reports-1)
  * [SigPep web graph reports (2)](#sigpep-web-graph-reports-1)
- * [From options](#from-options)
+ * [From options](#form-options)
 
 ----
 
