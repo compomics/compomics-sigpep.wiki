@@ -1,6 +1,6 @@
 # peptide signature transition set calculation (1) #
 The image below shows shows how sigpep calculates target peptides and background peptides. 
-![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_a.png)
+![test](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_a.png)
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
 
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
