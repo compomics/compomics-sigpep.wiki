@@ -1,7 +1,7 @@
 # Peptide signature transition set calculation (1) #
 The image below shows shows how sigpep calculates target peptides and background peptides. 
 
-![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_aa.png)
+![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_a.png)
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
 
@@ -14,8 +14,6 @@ Once the background and target calculations are established, it is straightforwa
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig1_b.png)
 
-![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
-
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
 
 ----
@@ -25,8 +23,6 @@ Next, the corresponding form must be completed by providing the information requ
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig2.png)
 
-![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
-
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
 
 ----
@@ -34,8 +30,6 @@ Next, the corresponding form must be completed by providing the information requ
 # SigPep web application performance #
   * SigPep calculates the peptide background on-the-fly per user request. As this is highly demanding to our servers, *a maximum of three user request are performed simultaneously*. New requests will be queued, and will be executed after other request were completed. Your request status will be displayed the notification bar in the top of the screen.
   * Calculation of a unique peptide set for a single proteins takes *60 seconds* in average.
-
-![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
 
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
 
@@ -49,8 +43,6 @@ All graphs are generated on-the-fly using the R package for statistical computin
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig3_a.png)
 
-![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
-
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
 
 ----
@@ -63,8 +55,6 @@ All graphs are generated on-the-fly using the R package for statistical computin
 [http://code.google.com/p/compomics-sigpep/source/browse/trunk/sigpep-webapp-vaadin/src/main/resources/r/barplot.r source]
 
 ![](https://github.com/compomics/compomics-sigpep/wiki/images/ms_fig3_b.png)
-
-![](https://github.com/compomics/compomics-sigpep/wiki/images/vspace.png)
 
 [Go to top of page](#peptide-signature-transition-set-calculation-1)
 
